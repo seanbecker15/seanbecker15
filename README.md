@@ -4,7 +4,7 @@ I'm a software engineer in Chicago building tools that let AI agents work autono
 
 ## Selected work
 
-- [Tiny Log MCP](https://github.com/seanbecker15/tiny-log-mcp): live, filtered application logs for coding agents, so they can see what the app did and check their fix.
+- [Tiny Log MCP](https://github.com/seanbecker15/tiny-log-mcp): lets coding agents read your app's logs while it runs, so they can see what happened and check their fix. Includes a live log viewer and has zero dependencies.
 - [Fantasy football tooling](https://github.com/seanbecker15/cbs-fantasy-tooling): automation for a family league with a long-running custom workflow.
 
 ## Background
