@@ -1,13 +1,16 @@
 # Sean Becker
 
-Software engineer in Chicago building software for a world of agents. I focus on giving agents useful context, reliable tools, and ways to verify their work.
+I'm a software engineer in Chicago building tools that let AI agents work autonomously, collaborate and verify their own work.
 
 ## Selected work
 
-- [Tiny Log MCP](https://github.com/seanbecker15/tiny-log-mcp): Live, filtered application logs for coding agents.
-- Production engineering: Helped deliver a shared playback architecture serving approximately 300,000 concurrent viewers and records-management software used by over 12,000 staff. Built a CLI assistant for querying application analytics with natural language.
-- [Fantasy football tooling](https://github.com/seanbecker15/cbs-fantasy-tooling): Automation for a family league with a long-running custom workflow.
+- [Tiny Log MCP](https://github.com/seanbecker15/tiny-log-mcp): live, filtered application logs for coding agents, so they can see what the app did and check their fix.
+- [Fantasy football tooling](https://github.com/seanbecker15/cbs-fantasy-tooling): automation for a family league with a long-running custom workflow.
 
-[Website and writing](https://seanbecker.me/) · [Résumé](https://seanbecker.me/resume) · [X](https://x.com/theseanbecker)
+## Background
+
+I'm a senior software engineer at Fubo, where I led the move to a shared smart TV playback core serving about 300,000 concurrent viewers. Before that, I worked on records management software used by more than 12,000 Chicago Police Department officers and staff.
+
+[Website and writing](https://seanbecker.me) · [Résumé](https://seanbecker.me/resume) · [LinkedIn](https://www.linkedin.com/in/seanmbecker) · [X](https://x.com/TheSeanBecker)
 
 For open-source contributions, open an issue on the relevant repository.
