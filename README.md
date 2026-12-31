@@ -1,21 +1,13 @@
-## Latest
-- Led upgrade from native media players to MSE based media players on Smart TV devices (~150k concurrent users)
-- Created CLI based chatbot to query and analyze client analytics from datadog
-- WebDriver tool to fetch standings for fantasy league ([cbs-fantasy-tooling](https://github.com/seanbecker15/cbs-fantasy-tooling))
+# Sean Becker
 
+Software engineer in Chicago building software for a world of agents. I focus on giving agents useful context, reliable tools, and ways to verify their work.
 
-## Contact
-- Looking to contribute to a project? Open an issue
-- [![Tweet](https://cdn.prod.website-files.com/5e0f1144930a8bc8aace526c/65dd9eb5aaca434fac4f1ca4_shields.io.svg)](https://x.com/theseanbecker)
+## Selected work
 
-<!-- Badges removed until I figure out which ones I actually want...   -->
-<!--
-<p align="center">
-  <a href="https://github.com/seanbecker15?tab=followers">
-    <img src="https://img.shields.io/github/followers/seanbecker15?label=Followers&logo=GitHub&style=for-the-badge" alt="GitHub badge" />
-  </a>
-  <a href="http://twitter.com/_SeanBecker">
-    <img src="https://img.shields.io/twitter/follow/_SeanBecker?label=Twitter&logo=twitter&style=for-the-badge" />
-  </a>
-</p>
--->
+- [Tiny Log MCP](https://github.com/seanbecker15/tiny-log-mcp): Live, filtered application logs for coding agents.
+- Production engineering: Helped deliver a shared playback architecture serving approximately 300,000 concurrent viewers and records-management software used by over 12,000 staff. Built a CLI assistant for querying application analytics with natural language.
+- [Fantasy football tooling](https://github.com/seanbecker15/cbs-fantasy-tooling): Automation for a family league with a long-running custom workflow.
+
+[Website and writing](https://seanbecker.me/) · [Résumé](https://seanbecker.me/resume) · [X](https://x.com/theseanbecker)
+
+For open-source contributions, open an issue on the relevant repository.
